@@ -1,0 +1,21 @@
+# Virtual environments
+venv/
+env/
+.venv/
+lexiassist-2/
+summarizer/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Torch / large binaries (extra safety)
+*.dll
+*.so
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
