@@ -8,6 +8,7 @@ import re
 from langgraph.checkpoint.memory import MemorySaver
 from langgraph.graph import StateGraph, START, END, MessagesState
 from models import summary_chain, summary_model_chain
+from gtts import gTTs
 
 
 load_dotenv()
@@ -52,6 +53,7 @@ def setup_rag_system(path: str)->str:
     loader = load_doc(path)
     summary= summarise(loader)
     return summary
+
     
 
 
